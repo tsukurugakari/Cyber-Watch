@@ -16,7 +16,7 @@
 
 namespace {
 constexpr char title[] = "CYBER WATCH";
-constexpr char version[] = "v0.05.19";
+constexpr char version[] = "v0.1.0";
 constexpr float degreesPerRadius = 57.29578f;
 constexpr uint32_t diagnosticsIntervalMs = 5000;
 constexpr uint32_t frameIntervalMicros = 1000000 / 30;

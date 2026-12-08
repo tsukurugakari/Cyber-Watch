@@ -1,3 +1,10 @@
 .pio/
 .pio-core/
+.vscode/
+.venv/
+__pycache__/
+*.log
+.env
+.env.*
+dist/
 .DS_Store

@@ -398,7 +398,7 @@ FetchStatus fetchSnapshot(ObservationSnapshot& snapshot, uint32_t& retryAfterMs)
     if (!http.begin(client, endpoint)) {
         return FetchStatus::retry;
     }
-    http.setUserAgent("CYBER-WATCH/0.05.19 (OffSeq public observation viewer)");
+    http.setUserAgent("CYBER-WATCH/0.1.0 (OffSeq public observation viewer)");
     http.addHeader("Accept", "application/json");
     const char* headers[] = {"Content-Type", "Retry-After"};
     http.collectHeaders(headers, 2);
